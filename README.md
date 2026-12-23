@@ -1,16 +1,18 @@
-## Hi there 👋
+## Xin chào, mình là Nguyễn Thị Thanh Hương  👋
 
-<!--
-**Ngthanhhuong/Ngthanhhuong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sinh viên năm nhất ngành Công nghệ thông tin, Trường Đại học Giao thông vận tải.
 
-Here are some ideas to get you started:
+## Mục tiêu nghề nghiệp
+Trở thành kỹ sư kiểm thử xâm nhập (Penetration Tester).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Đang học
+- Linux và mạng máy tính
+- Python, C/C++ cơ bản
+- Nền tảng bảo mật ứng dụng web (OWASP Top 10)
+
+## Kế hoạch
+- Dựng phòng lab ảo và đăng write-up lên GitHub
+- Thi chứng chỉ eJPT
+
+## Liên hệ
+- Email: thanhhuong10122008@gmail.com
