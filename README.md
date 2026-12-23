@@ -6,13 +6,12 @@ Sinh viên năm nhất ngành Công nghệ thông tin, Trường Đại học Gi
 Trở thành kỹ sư kiểm thử xâm nhập (Penetration Tester).
 
 ## Đang học
-- Linux và mạng máy tính
-- Python, C/C++ cơ bản
-- Nền tảng bảo mật ứng dụng web (OWASP Top 10)
+  Win và mạng máy tính
+  Python, C/C++ cơ bản
+  Nền tảng bảo mật ứng dụng web 
 
 ## Kế hoạch
-- Dựng phòng lab ảo và đăng write-up lên GitHub
-- Thi chứng chỉ eJPT
+Thi chứng chỉ eJPT
 
 ## Liên hệ
 Email: thanhhuong10122008@gmail.com
